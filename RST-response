@@ -1,0 +1,10 @@
+		switch {
+		case tcp.SYN && tcp.ACK:
+			s.results[key] = SynResult{Host: ip.SrcIP.String(), Port: int(tcp.SrcPort), State: Open, TTL: ip.TTL, Window: tcp.Window}
+		case tcp.RST:
+			state := Closed
+			if tcp.ACK { // some stacks send RST+ACK to invalid-flag probes
+				state = Closed
+			}
+			s.results[key] = SynResult{Host: ip.SrcIP.String(), Port: int(tcp.SrcPort), State: state}
+		}
