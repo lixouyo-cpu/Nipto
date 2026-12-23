@@ -21,4 +21,7 @@ elixir nipto.exs --host example.com --ports 80,443,8443 -v
 elixir nipto.exs --host 192.168.1.0/24 --ports 22,80,443 -c 100 --out scan.json
 
 # View all options
-elixir nipto.exs --help
+elixir nipto.exs --help.                                                          
+Disclaimer
+
+This tool is intended for educational purposes, network administration, and authorized security auditing only. Do not scan networks or systems without explicit permission.
