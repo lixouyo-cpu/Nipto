@@ -643,5 +643,5 @@ defmodule Nipto do
 
             [
               """
-              Nmap-style scan report for #{host}
+               scan report for #{host}
               Host 
