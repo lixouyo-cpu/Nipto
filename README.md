@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # NIPTO v2 — Network Inspection & Probing Tool
 
 A fast, zero-dependency TCP, HTTP, and SSL/TLS scanner written in Elixir. NIPTO grabs service banners, inspects X.509 SSL/TLS certificates, checks certificate expiration, and audits missing HTTP security headers.
